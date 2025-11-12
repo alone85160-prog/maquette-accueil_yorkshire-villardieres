@@ -1,0 +1,233 @@
+
+* {
+    margin: 0;
+}
+h1 {
+    font-family: "Caveat", cursive;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;
+}
+header {
+    background-color: #4d3566 ;
+    height: 85px;
+}
+nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+a {
+    margin: 15px;
+    text-decoration: none;
+    font-size: 20px;
+    color: white;
+}
+
+.welcome__title {
+    background-image: url(img/chien-yorkshire-course-herbe.jpg);
+    height: 60vh;
+    margin-left: 7px;
+    margin-right: 7px;
+}
+
+.title__Yorkshires {
+    display: flex;
+    color: white;
+    font-size: 2.5rem;
+    justify-content: center;
+    align-items: center;
+    position:absolute;
+    top: 29vh;
+    left: 35%;
+}   
+
+.welcome__presentation {
+    display: flex;
+    background-color: white;
+    height: 30vh;
+    color: black;
+    flex-direction: column;
+    align-items: center;
+    margin: 60px;
+
+
+}
+
+.section__owner {
+    display:flex;
+    background: #ECE7F1;
+    height: 50vh;
+    color: white;
+    align-items: center;
+    justify-content: center;
+}
+
+.div__owner {
+    display:flex;
+    flex-direction:column;
+    justify-content: center;
+    align-items: center;
+}
+
+.title__presentation {
+    color: #916fae;
+    font-size: 40px;
+    margin: 40px;
+    font-family: "Caveat", cursive;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;
+
+}
+
+p { 
+    margin: 5px;
+    width: 400px;
+    text-align: start;
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;
+}
+
+.image__vieillard { 
+    height: 400px;
+    margin: 40px;
+}
+
+b {
+    color:black
+}
+
+.welcome__paragraphe {
+    width: 500px;
+    text-align: start;
+
+
+}
+
+.image__ownerfirst {
+    background-image: url(img/chien-yorkshire-herbe.jpg);
+    height:200px;
+    margin-left: 10px;
+    margin-right: 10px;
+
+}
+
+
+.image__ownersecond {
+    display: flex;
+    height: 170px;
+    background-image: url(img/FOND_OS.jpg);
+    margin-left: 10px;
+    margin-right: 10px;
+    filter: opacity(0.8) drop-shadow(0 0 0 #aa5a05);
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    flex-direction: column;
+}
+
+.welcome__infolink {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 30px;
+    text-align: center;
+
+}
+
+.welcome_divinfo p {
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 10px;
+}
+
+.text_deco {
+    display: flex;
+    color:#4d3566;
+    flex-direction: column;
+    justify-content: center;
+}
+
+button {
+    border-radius: 15px;
+    width: 150px;
+    height: 35px;
+    color: white;
+    background-color: #4d3566;
+}
+
+.img__chiot {
+    border-radius: 200px;
+    width: 200px;
+    border-style: solid;
+    border-color: #4d3566;
+    border-width: 10px;
+}
+
+.foot_lastimg {
+    background-image: url(img/chien-yorkshire-terrier-jardin.jpg);
+    height: 50vh;
+    margin: 10px;
+    margin-bottom: 0;
+
+
+}
+
+.foot__of__page {
+    display: flex;
+    background-color: #916fae;
+    height: 200px;
+    flex-direction: row;
+    justify-content:space-around;
+    align-items: center;
+
+}
+
+.foot__text {
+    display: flex;
+    color: white;
+    font-size: 18px;
+    flex-direction: column;
+
+
+}
+
+.img__logofooter {
+    height: 100px;
+}
+
+
+.logo__footerpage {
+
+    height: 40px;
+}
+
+.footer_endcontent {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+.title_logo {
+    color: white;
+}
+
+@media screen and (max-width: 1500px) {
+
+        body {
+            width: 90%;
+        }
+
+
+        img {
+            width: 90%;
+        }
+
+
+}
